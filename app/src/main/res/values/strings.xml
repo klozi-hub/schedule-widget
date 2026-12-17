@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Розклад</string>
+    <string name="widget_large_name">Розклад 4×2</string>
+    <string name="widget_small_name">Розклад 2×2</string>
+    <string name="widget_strip_name">Розклад 4×1</string>
+    <string name="widget_large_desc">Урок, наступні уроки, годинник і відлік до Нового року</string>
+    <string name="widget_small_desc">Поточний урок і годинник</string>
+    <string name="widget_strip_desc">Компактна смужка з поточним уроком</string>
+</resources>
